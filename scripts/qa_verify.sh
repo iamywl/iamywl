@@ -5,7 +5,7 @@
 #   1. Well-formed XML for all SVG assets
 #   2. 100% Valid relative links inside README.md & AGENTS/
 #   3. Dual-theme pairing (light.svg and dark.svg)
-#   4. Absolute Privacy lockdown (No real names, no private personal emails)
+#   4. Absolute Privacy lockdown (No real names, no emails, no cert serials)
 #   5. Idempotent state execution
 # ==============================================================================
 
@@ -18,8 +18,6 @@ echo "=========================================================="
 echo "🚀 Starting Full 5-Stage QA Integrity Verification Suite"
 echo "Target Repository: $REPO_ROOT"
 echo "=========================================================="
-
-FAILED=0
 
 # ------------------------------------------------------------------------------
 # Stage 1: SVG XML Syntax Validation
@@ -78,7 +76,6 @@ checked = 0
 for pat in patterns:
     for match in re.findall(pat, content):
         clean_path = match.split()[0].rstrip('"\';')
-        # Remove query params or anchors
         base_path = clean_path.split('?')[0].split('#')[0]
         if base_path.startswith('./'):
             rel_path = base_path[2:]
@@ -128,14 +125,16 @@ import sys
 import glob
 
 forbidden_patterns = [
-    r'[a-zA-Z0-9_.+-]+@naver\.com',
-    r'[a-zA-Z0-9_.+-]+@daum\.net',
-    r'[a-zA-Z0-9_.+-]+@gmail\.com',
+    r'[a-zA-Z0-9_.+-]+@[a-zA-Z0-9-]+\.[a-zA-Z0-9-.]+',
+    r'이용원',
+    r'이용우',
     r'권혜강',
-    r'이용우'
+    r'ywlee',
+    r'yongdev',
+    r'SEI-'
 ]
 
-scanned_files = ['README.md', 'DESIGN_AGENT.md'] + glob.glob('AGENTS/*.md')
+scanned_files = ['README.md', 'DESIGN_AGENT.md'] + glob.glob('AGENTS/*.md') + glob.glob('assets/*.svg')
 failed = False
 
 for file_path in scanned_files:
@@ -143,14 +142,14 @@ for file_path in scanned_files:
         lines = f.readlines()
         for idx, line in enumerate(lines, 1):
             for pat in forbidden_patterns:
-                if re.search(pat, line):
+                if re.search(pat, line, re.IGNORECASE):
                     print(f"  ❌ Privacy Leakage in {file_path}:{idx}: Match '{pat}' in line:\n     {line.strip()}")
                     failed = True
 
 if failed:
     sys.exit(1)
 else:
-    print(f"  ✅ Scanned {len(scanned_files)} markdown documents. 100% Privacy Lockdown Enforced.")
+    print(f"  ✅ Scanned {len(scanned_files)} files (markdown + SVG). 100% Privacy Lockdown Enforced.")
 EOF
 
 # ------------------------------------------------------------------------------

@@ -35,7 +35,7 @@
 - 라이트 모드 이미지와 다크 모드 이미지가 누락 없이 매칭되어 테마 전환 시 레이아웃 깨짐이 없는지 검사합니다.
 
 ### 2.4 Stage 4: Privacy Leakage Lockdown
-- 개인 실명, `@naver.com`, `@gmail.com` 등의 개인 메일, 특정 사설 학원/대학명이 README 및 공개 에셋에 노출되지 않았는지 검사합니다.
+- 개인 실명, 이메일 주소, 이니셜, 증서 번호, 특정 사설 학원/대학/지역명이 README 및 공개 에셋에 노출되지 않았는지 검사합니다.
 
 ### 2.5 Stage 5: Idempotency & Workflow Integrity
 - 워크플로우 YAML 파일의 문법 검증 및 스크립트 실행 후 `git diff` 결과가 멱등성을 유지하는지 확인합니다.

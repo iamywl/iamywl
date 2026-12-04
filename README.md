@@ -7,25 +7,25 @@
   <img src="./assets/hero_banner_light.svg" width="100%" alt="@iamywl - Infrastructure &amp; Security Architect" />
 </picture>
 
-<!-- Real-time Typing Introduction (Simple & Modern Pretendard) -->
+<!-- Real-time Typing Introduction -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Pretendard&weight=700&size=16&duration=2800&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Infrastructure+%26+Security+Architect+%40iamywl;Zero-Trust+Kernel+Tracing+via+eBPF+%26+Linux+Performance;Tart+VM+Multi-Cluster+Kubernetes+on+Apple+Silicon;Deterministic+IaC+%26+High-Concurrency+epoll+WAS">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Pretendard&weight=700&size=16&duration=2800&pause=1100&color=2563EB&center=true&vCenter=true&width=680&lines=Infrastructure+%26+Security+Architect+%40iamywl;Zero-Trust+Kernel+Tracing+via+eBPF+%26+Linux+Performance;Tart+VM+Multi-Cluster+Kubernetes+on+Apple+Silicon;Deterministic+IaC+%26+High-Concurrency+epoll+WAS">
-    <img src="https://readme-typing-svg.demolab.com?font=Pretendard&weight=700&size=16&duration=2800&pause=1100&color=2563EB&center=true&vCenter=true&width=680&lines=Infrastructure+%26+Security+Architect+%40iamywl;Zero-Trust+Kernel+Tracing+via+eBPF+%26+Linux+Performance;Tart+VM+Multi-Cluster+Kubernetes+on+Apple+Silicon;Deterministic+IaC+%26+High-Concurrency+epoll+WAS" alt="Typing Intro" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Pretendard&weight=700&size=16&duration=2800&pause=1100&color=58A6FF&center=true&vCenter=true&width=700&lines=Infrastructure+%26+Security+Architect+%40iamywl;ebpf_NSR+%C2%B7+Kernel+Runtime+Attack+Detection+(99%25+F1);infra-failure-drill+%C2%B7+KVM+Failure+Injection+%26+0-Loss+PITR;DEVOPS+%C2%B7+3-Cluster+K8s+%2B+Data+HA+%2B+7-MSA+Platform">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Pretendard&weight=700&size=16&duration=2800&pause=1100&color=2563EB&center=true&vCenter=true&width=700&lines=Infrastructure+%26+Security+Architect+%40iamywl;ebpf_NSR+%C2%B7+Kernel+Runtime+Attack+Detection+(99%25+F1);infra-failure-drill+%C2%B7+KVM+Failure+Injection+%26+0-Loss+PITR;DEVOPS+%C2%B7+3-Cluster+K8s+%2B+Data+HA+%2B+7-MSA+Platform">
+    <img src="https://readme-typing-svg.demolab.com?font=Pretendard&weight=700&size=16&duration=2800&pause=1100&color=2563EB&center=true&vCenter=true&width=700&lines=Infrastructure+%26+Security+Architect+%40iamywl;ebpf_NSR+%C2%B7+Kernel+Runtime+Attack+Detection+(99%25+F1);infra-failure-drill+%C2%B7+KVM+Failure+Injection+%26+0-Loss+PITR;DEVOPS+%C2%B7+3-Cluster+K8s+%2B+Data+HA+%2B+7-MSA+Platform" alt="Typing Intro" />
   </picture>
 </p>
 
 <!-- Modern Flat-Square Badges (Toss & Apple Calibrated) -->
 <p align="center">
   <a href="https://iamywl.github.io"><img src="https://img.shields.io/badge/Live_Portfolio-iamywl.github.io-3182F6?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Portfolio" /></a>
-  <img src="https://img.shields.io/badge/Status-🟢_Open_for_Staff_Roles-10B981?style=flat-square" alt="Status: Open for Staff Roles" />
-  <img src="https://img.shields.io/badge/Kernel-Linux_6.x-0F172A?style=flat-square&logo=linux&logoColor=white" alt="Linux 6.x" />
-  <img src="https://img.shields.io/badge/eBPF-libbpf_%2F_BCC-2563EB?style=flat-square&logo=c&logoColor=white" alt="eBPF" />
-  <img src="https://img.shields.io/badge/K8s-Multi--Cluster-0284C7?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/IaC-Terraform-6366F1?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/GitOps-ArgoCD-F59E0B?style=flat-square&logo=argo&logoColor=white" alt="ArgoCD" />
-  <img src="https://img.shields.io/badge/SecOps-Trivy_%26_Falco-10B981?style=flat-square&logo=snyk&logoColor=white" alt="SecOps" />
+  <img src="https://img.shields.io/badge/eBPF-BCC_%2F_Kernel-2563EB?style=flat-square&logo=linux&logoColor=white" alt="eBPF BCC" />
+  <img src="https://img.shields.io/badge/Virt-KVM_%26_Tart_VM-0F172A?style=flat-square&logo=linux&logoColor=white" alt="KVM & Tart VM" />
+  <img src="https://img.shields.io/badge/K8s-v1.35_3--Cluster-0284C7?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes v1.35" />
+  <img src="https://img.shields.io/badge/CNI-Cilium_eBPF-059669?style=flat-square&logo=cilium&logoColor=white" alt="Cilium CNI" />
+  <img src="https://img.shields.io/badge/IaC-Terraform_%26_Ansible-6366F1?style=flat-square&logo=terraform&logoColor=white" alt="Terraform & Ansible" />
+  <img src="https://img.shields.io/badge/Data_HA-Patroni_%2F_CNPG-1D4ED8?style=flat-square&logo=postgresql&logoColor=white" alt="Patroni & CNPG" />
+  <img src="https://img.shields.io/badge/Observability-VictoriaMetrics_%26_Grafana-F59E0B?style=flat-square&logo=grafana&logoColor=white" alt="Observability" />
 </p>
 
 <!-- Floating Quick Connect Dock -->
@@ -39,7 +39,7 @@
 
 <br/><br/>
 
-<!-- Tactical Command Deck (Apple HIG Tactile Switch Matrix) -->
+<!-- Tactical Command Deck -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/tactile_deck_dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/tactile_deck_light.svg">
@@ -51,106 +51,78 @@
 <br/>
 
 ### 🌤️ Engineering Focus &amp; Core Stacks
-<sub>Architectural Specializations &amp; Production Reliability Metrics</sub>
+<sub>3 Pinned Architecture Tracks · Verified Measurements &amp; Reproducible Operations</sub>
 
-| Classification | Technical Specialization &amp; Architecture Matrix |
+| Classification | Technical Specialization &amp; Verified Scope |
 | :--- | :--- |
-| **Primary Domain** | **Infrastructure &amp; Security Architect \| Cloud Native &amp; Systems** |
-| **Target Roles** | **Senior SRE / Platform Engineer / DevSecOps Architect / Linux Systems Engineer** |
-| **Kernel &amp; Systems** | `Linux Kernel 6.x` · `eBPF (BCC/libbpf)` · `C / C++` · `Go` · `epoll WAS` · `VirtIO` |
-| **Cloud Native &amp; K8s** | `Kubernetes (Multi-Cluster)` · `Tart VM (Apple Silicon)` · `ArgoCD GitOps` · `Cilium CNI` · `MetalLB` |
-| **SecOps &amp; IaC** | `Terraform` · `Ansible` · `Trivy CVE Gating` · `Falco Runtime` · `Kyverno` · `HashiCorp Vault` |
-| **Production Metrics** | **&lt; 1.2μs** hook latency · **100k+ SYN/s** mitigated · **99.9%** K8s SLA · **10,000+** conn |
+| **Primary Domain** | **Infrastructure &amp; Security Architect \| Kernel · SRE Failure Drills · Multi-Cluster K8s** |
+| **Kernel &amp; Security (`ebpf_NSR`)** | `Linux Kernel` · `eBPF / BCC` · `C / Python` · `sys_enter / kprobe` · `AdaBoost / XGBoost` |
+| **SRE &amp; Resilience (`infra-failure-drill`)** | `KVM / libvirt` · `Terraform` · `Ansible` · `Patroni + etcd` · `WAL-G (zstd PITR)` · `Restic` · `Ceph RGW` · `HAProxy / Nginx` |
+| **Cloud Native &amp; MSA (`DEVOPS`)** | `Kubernetes v1.35 (3 Clusters, 9 Nodes)` · `Tart VM (ARM64)` · `Cilium eBPF CNI` · `CloudNativePG` · `Redis Sentinel` · `Kafka KRaft` · `Spring Boot (7 MSA)` |
+| **Observability &amp; SecOps** | `VictoriaMetrics / vmalert` · `OpenSearch / Fluent Bit` · `Prometheus / Grafana` · `auditd` · `Trivy` · `SeaweedFS` |
+| **Verified Highlights** | **99% F1 (`<1.8%` CPU)** · **0-Loss PITR (5GB/26M rows)** · **0/2,409 Rolling Patch Fail** · **38/38 E2E Smoke** · **0 Oversell** |
 
 <br/>
 
 ### 📐 Systems &amp; Infrastructure Architecture Matrix
-<sub>Verified Engineering Benchmarks &amp; Low-Level Architectural Solutions</sub>
+<sub>Verified Engineering Benchmarks &amp; Failure-Tested Architecture</sub>
 
-| Architectural Vector | Benchmark / SLA Target | Engineering Implementation &amp; Solution |
+| Architectural Vector | Verified Measurement / Benchmark | Engineering Implementation &amp; Evidence |
 | :--- | :--- | :--- |
-| **⚡ Sub-Microsecond Kernel Tracing** | `< 1.2μs` hook latency · Zero context switch | eBPF non-blocking ring-buffer ingestion &amp; in-kernel XDP packet filtering |
-| **🛡️ Zero-Trust Runtime Defense** | Shift-Left CVE Gating · `< 500ms` Falco alerting | Kyverno zero-root policy enforcement &amp; Trivy cryptographic provenance gates |
-| **🚀 Deterministic Multi-Cluster IaC** | `< 42s` cluster ready · 0% drift | 100% declarative Terraform lifecycle management on Apple Silicon ARM64 |
-| **🔥 High-Concurrency Async WAS** | `10,000+` concurrent conns · Sub-5ms p99 | Linux `epoll` edge-triggered reactor pattern &amp; zero-copy ring buffer allocations |
+| **⚡ Kernel Syscall Defense (`ebpf_NSR`)** | `99% F1-Score` · `< 1.8% CPU` · `< 1.2μs` hook | BCC `kprobe`/`sys_enter` ring-buffer feature extraction + AdaBoost/XGBoost Race Condition &amp; Heap Spray detection |
+| **🛡️ Disaster Recovery &amp; PITR (`infra-failure-drill`)** | `0-Loss PITR` (5GB/26M rows) · `RTO 11.5–13.6s` | Patroni + etcd 3-node HA, WAL-G zstd + Ceph RGW, `ti-wal-restore` exit-126 split-restore guard, 11/11 isolated restore-verify (`7.8–12.9s`) |
+| **🔁 Zero-Downtime Operations (`infra-failure-drill`)** | `0 / 2,409` rolling patch failures · `5/6` drift caught | Drain-before-reboot rolling patch (vs `58/945` uncoordinated), alert tuning `12 → 6` notifications (`0` missed root cause), 17 troubleshooting logs |
+| **☸️ Multi-Cluster K8s &amp; 7-MSA (`DEVOPS`)** | `9/9 Nodes Ready` · `38/38 E2E Smoke` · `0 Oversell` | 3-Cluster Tart K8s (`platform`/`dev`/`prod`) + CNPG Sync Quorum (`0B` lag) + Redis Sentinel + Kafka KRaft + 7 MSA (`100T/40` stock exact, ledger diff `0`) |
 
 <br/>
 
-### 🚀 Flagship Production &amp; Research Showcases
-<sub>Verified Core Repositories · Dual-Theme Bento Cards with Production Metrics</sub>
+### 📌 Pinned Flagship Repositories (3 Core Architectures)
+<sub>Directly Aligned with GitHub Pinned Repositories · Dual-Theme Bento Cards</sub>
 
-<!-- Row 1: ebpf_NSR & service_infra -->
+<!-- Row 1: ebpf_NSR & infra-failure-drill -->
 <p align="center">
   <a href="https://github.com/iamywl/ebpf_NSR">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card_ebpf_nsr_dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/card_ebpf_nsr_light.svg">
-      <img src="./assets/card_ebpf_nsr_light.svg" width="49%" alt="ebpf_NSR - Kernel Attack Detection System via eBPF &amp; ML" />
+      <img src="./assets/card_ebpf_nsr_light.svg" width="49%" alt="ebpf_NSR - eBPF &amp; ML Kernel Runtime Attack Detection" />
     </picture>
   </a>
-  <a href="https://github.com/iamywl/service_infra">
+  <a href="https://github.com/iamywl/infra-failure-drill">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card_service_infra_dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card_service_infra_light.svg">
-      <img src="./assets/card_service_infra_light.svg" width="49%" alt="service_infra - Tart VM Multi-Cluster K8s" />
-    </picture>
-  </a>
-</p>
-
-<!-- Row 2: IaC_apple_sillicon & devsecops -->
-<p align="center">
-  <a href="https://github.com/iamywl/IaC_apple_sillicon">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card_iac_apple_silicon_dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card_iac_apple_silicon_light.svg">
-      <img src="./assets/card_iac_apple_silicon_light.svg" width="49%" alt="IaC_apple_sillicon - Apple Silicon Native Multi-Cluster K8s IaC" />
-    </picture>
-  </a>
-  <a href="https://github.com/iamywl/devsecops">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card_devsecops_dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card_devsecops_light.svg">
-      <img src="./assets/card_devsecops_light.svg" width="49%" alt="devsecops - Enterprise DevSecOps 4-Cluster Platform" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card_infra_failure_drill_dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card_infra_failure_drill_light.svg">
+      <img src="./assets/card_infra_failure_drill_light.svg" width="49%" alt="infra-failure-drill - KVM SRE Failure Injection &amp; PITR/HA" />
     </picture>
   </a>
 </p>
 
-<!-- Row 3: Middleware_Hello & ROMA -->
+<!-- Row 2: DEVOPS (Full-Width Flagship) -->
 <p align="center">
-  <a href="https://github.com/iamywl/Middleware_Hello">
+  <a href="https://github.com/iamywl/DEVOPS">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card_middleware_hello_dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card_middleware_hello_light.svg">
-      <img src="./assets/card_middleware_hello_light.svg" width="49%" alt="Middleware_Hello - High-Concurrency Linux WAS" />
-    </picture>
-  </a>
-  <a href="https://github.com/iamywl/ROMA">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card_roma_dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card_roma_light.svg">
-      <img src="./assets/card_roma_light.svg" width="49%" alt="ROMA - High-Scale Cloud Microservice Backend" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card_devops_dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card_devops_light.svg">
+      <img src="./assets/card_devops_light.svg" width="100%" alt="DEVOPS - 3-Cluster Tart VM K8s, Data HA &amp; 7-MSA Platform" />
     </picture>
   </a>
 </p>
 
 <br/>
 
-### 📂 Production Codebases &amp; Impact Summary
-<sub>Direct Links, Verified Targets and Technology Arsenal Breakdown</sub>
+### 📂 Pinned Codebases &amp; Verified Impact Summary
+<sub>Direct Links, Verified Measurements &amp; Technology Stack Breakdown</sub>
 
-| Repository | Architectural Focus | Key Verified Metric | Primary Stack |
+| Pinned Repository | Architectural Focus | Key Verified Metric | Primary Stack |
 | :--- | :--- | :--- | :--- |
-| [**`ebpf_NSR`**](https://github.com/iamywl/ebpf_NSR) | Kernel attack detection &amp; ML runtime defense | **&lt; 1.2μs** latency · **100k+ SYN/s** | `eBPF` `C/C++` `Python ML` |
-| [**`service_infra`**](https://github.com/iamywl/service_infra) | Tart VM 4-Node Multi-Cluster K8s | **99.9%** Uptime SLA · Zero Downtime | `Tart VM` `K8s` `ArgoCD` `Cilium` |
-| [**`IaC_apple_sillicon`**](https://github.com/iamywl/IaC_apple_sillicon) | Apple Silicon Native K8s IaC automation | **&lt; 42s** Cluster Ready · 0% Drift | `Terraform` `Ansible` `ARM64` |
-| [**`devsecops`**](https://github.com/iamywl/devsecops) | Enterprise DevSecOps 4-Cluster Platform | **100%** CVE Gating · **&lt; 500ms** Alert | `Trivy` `Falco` `Kyverno` `K8s` |
-| [**`Middleware_Hello`**](https://github.com/iamywl/Middleware_Hello) | High-Concurrency Linux WAS (epoll reactor) | **10,000+** Conns · **Sub-5ms** p99 | `epoll` `C/C++` `Zero-Copy` `Linux` |
-| [**`ROMA`**](https://github.com/iamywl/ROMA) | High-Scale Cloud Microservice Backend | **p95 &lt; 38ms** · **94%+** Cache Hit | `K8s` `HPA` `Redis` `PostgreSQL` |
+| [**`ebpf_NSR`**](https://github.com/iamywl/ebpf_NSR) | Kernel runtime attack detection (Race Condition &amp; Heap Spray) | **99% F1** · **&lt; 1.8% CPU** · **&lt; 1.2μs** hook | `eBPF / BCC` `C / Python` `XGBoost / AdaBoost` |
+| [**`infra-failure-drill`**](https://github.com/iamywl/infra-failure-drill) | KVM 6-VM failure injection, Patroni HA, WAL-G PITR &amp; rolling patch | **0-Loss PITR** · **11/11 Verify** · **0/2,409 Patch Fail** | `KVM / Terraform` `Ansible` `Patroni / WAL-G` `Ceph` `VictoriaMetrics` |
+| [**`DEVOPS`**](https://github.com/iamywl/DEVOPS) | 3-Cluster Tart K8s, Data HA &amp; 7 high-concurrency ticketing MSA | **9/9 Nodes** · **38/38 E2E Smoke** · **0 Oversell** | `K8s v1.35` `Cilium` `CNPG / Redis / Kafka` `Spring Boot` |
 
 <br/>
 
 ### 🛠️ Technical Arsenal (Bento Architecture)
-<sub>4-Quadrant Deep Technology Matrix · Categorized Systems &amp; Cloud Stacks</sub>
+<sub>4-Quadrant Deep Technology Matrix · Categorized Kernel, SRE &amp; Cloud Native Stacks</sub>
 
 <p align="center">
   <picture>
@@ -176,31 +148,31 @@
 <br/>
 
 ### 📊 Production Telemetry &amp; Transparent GitHub Stats
-<sub>Real-Time Commit Activity, Language Ratios, Live Telemetry &amp; 3D Voxel Grass</sub>
+<sub>Verified Engineering Telemetry, Language Ratios &amp; 3D Contribution Graph</sub>
 
-<!-- GitHub Stats & Top Languages & Streak (Calibrated Monochrome & Toss Blue) -->
+<!-- GitHub Stats & Top Languages & Streak -->
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=iamywl&show_icons=true&theme=transparent&bg_color=00000000&hide_border=true&title_color=3182F6&icon_color=3182F6&text_color=64748B" height="152" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamywl&layout=compact&theme=transparent&bg_color=00000000&hide_border=true&title_color=3182F6&text_color=64748B" height="152" alt="Top Languages" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamywl&theme=transparent&background=00000000&hide_border=true&ring=3182F6&fire=3182F6&currStreakNum=3182F6&sideNums=64748B&currStreakLabel=3182F6&sideLabels=64748B" height="152" alt="GitHub Streak" />
 </p>
 
-<!-- GitHub Profile Summary Cards (Clean Modern Grid) -->
+<!-- GitHub Profile Summary Cards -->
 <p align="center">
   <img src="./profile-summary-card-output/github/1-repos-per-language.svg" width="49%" alt="Repos per Language" />
   <img src="./profile-summary-card-output/github/2-most-commit-language.svg" width="49%" alt="Most Commit Language" />
 </p>
 
-<!-- Live Production Telemetry Metrics -->
+<!-- Verified Telemetry Strip -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/system_telemetry_dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/system_telemetry_light.svg">
-    <img src="./assets/system_telemetry_light.svg" width="100%" alt="System Telemetry &amp; Production Metrics" />
+    <img src="./assets/system_telemetry_light.svg" width="100%" alt="System Telemetry &amp; Verified Metrics" />
   </picture>
 </p>
 
-<!-- 3D Isometric Contribution Grass (Simple & Modern Dual-Theme) -->
+<!-- 3D Isometric Contribution Grass -->
 <h4 align="center">🌱 3D Isometric Contribution Grass</h4>
 <p align="center">
   <picture>
@@ -221,136 +193,86 @@
 
 <br/>
 
-### 🛰️ Engineering Roadmap: 2026-2027 Trajectory
-<sub>Strategic Systems Engineering &amp; Platform Architecture Milestones</sub>
+### 🛰️ Engineering Trajectory (Verified &amp; Active Tracks)
+<sub>Evidence-First Execution Status Across the 3 Pinned Tracks</sub>
 
-| Phase | Milestone Track | Focus &amp; Research Scope | Target Outcome |
+| Track | Repository | Verified Scope &amp; Current Status | Status |
 | :--- | :--- | :--- | :--- |
-| **Phase 01: Core Kernel Observability** | `eBPF & Linux 6.x` | Kernel syscall tracing, non-blocking ring buffer ingestion, and XDP packet defense | `< 1.2μs` Hook Latency |
-| **Phase 02: Resilient Cloud Native** | `Tart VM Multi-Cluster` | ARM64 macOS virtualization, Cilium CNI, MetalLB L2 failover, and ArgoCD progressive canary | `99.9%` Uptime SLA |
-| **Phase 03: Shift-Left DevSecOps** | `Zero-Trust SecOps Platform` | Automated Trivy CI/CD gating, Cosign provenance signatures, and real-time Falco runtime alerts | `100%` Shift-Left Gating |
-| **Phase 04: High-Scale Systems** | `epoll Reactor & WAS Engine` | C10K concurrency mastery, zero-copy buffer pools, and sub-5ms low latency request dispatching | `10,000+` Concurrent Conns |
+| **Track 01: Kernel eBPF Defense** | `ebpf_NSR` | BCC `kprobe`/`sys_enter` syscall profiling + AdaBoost/XGBoost Race Condition &amp; Heap Spray detection | ✅ Verified (`99% F1`) |
+| **Track 02: SRE Failure Drills** | `infra-failure-drill` | Stages 1–9 complete: KVM 6-VM, Patroni + etcd HA, WAL-G zstd PITR (5GB/26M rows), Rolling Patch, 17 TS logs | ✅ Stages 1–9 Verified |
+| **Track 03: Multi-Cluster Platform** | `DEVOPS` | Gate 0–2 verified (`platform`/`dev`/`prod`, CNPG/Redis/Kafka HA, 7 MSA, `38/38` smoke, `0` oversell) · Phase 3–5 active | 🚧 Phase 3–5 Active |
 
 <br/>
 
 ### 🔍 Architectural Deep-Dives &amp; Verified Specifications
-<sub>Technical Whitepaper Summaries · Problem Statements &amp; Production Metrics</sub>
+<sub>Technical Summaries · Only Verified Measurements &amp; Explicit Boundaries</sub>
 
 <details>
-<summary><b>🔍 Deep Dive 01: ebpf_NSR · Kernel Defense &amp; Runtime Security</b></summary>
+<summary><b>🔍 Deep Dive 01: ebpf_NSR · Kernel Runtime Attack Detection (eBPF &amp; ML)</b></summary>
 
-> **Problem Statement:** User-space intrusion detection systems (IDS) incur heavy context-switch penalties (>15% CPU) and cannot intercept evasive kernel-level syscall anomalies in real-time.
+> **Problem Statement:** User-space tracing (`strace`/`ptrace`) incurs high context-switch overhead (&gt;15% CPU) and struggles to capture fast kernel-level Race Condition and Heap Spray exploit patterns in container environments.
 
-- **Tracepoint Attachment:** In-kernel eBPF probes attached to `sys_enter` and `kprobe` hooks for non-intrusive runtime introspection.
-- **Zero-Copy Ingestion:** Ring-buffer transfers process event descriptors directly to a user-space monitoring daemon without memory copies.
-- **Anomaly Detection:** Lightweight isolation forest & statistical inference engine detects container breakout attempts and anomalous execution paths.
+- **In-Kernel Feature Extraction:** Attaches eBPF/BCC probes to `sys_enter` and `kprobe` hooks, tracking `syscall_count`, `syscall_vel`, argument/kind similarity, and `prev_args[6]` per thread (`struct thread_syscall_info`).
+- **Low-Overhead Streaming:** Streams compact kernel telemetry to user space without heavyweight `ptrace` traps, keeping runtime CPU overhead under `1.8%`.
+- **ML Inference Defense:** Trains and evaluates AdaBoost and XGBoost classifiers on collected syscall sequences to detect Race Condition and Heap Spray exploits.
 
-| Telemetry Dimension | Benchmark / SLA Target | Verified Production Metric | Status |
-| :--- | :--- | :--- | :--- |
-| **Hook Execution Latency** | `< 5.0 μs` | **`< 1.2 μs`** | 🟢 In-Budget |
-| **Threat Mitigation Rate** | `> 50,000 SYN/s` | **`100,000+ SYN/s mitigated`** | 🟢 Saturation Proof |
-| **CPU Footprint** | `< 5.0% CPU overhead` | **`< 1.8% CPU`** | 🟢 Low Overhead |
+| Telemetry Dimension | Verified Measurement | Status |
+| :--- | :--- | :--- |
+| **Detection Accuracy (Race Condition)** | **`99% F1-Score`** | 🟢 Verified |
+| **Hook Execution Latency** | **`< 1.2 μs`** | 🟢 Low Latency |
+| **Runtime CPU Overhead** | **`< 1.8% CPU`** (vs `ptrace` &gt;15%) | 🟢 Low Overhead |
 
 </details>
 
 <details>
-<summary><b>🔍 Deep Dive 02: service_infra · Tart VM Multi-Cluster Kubernetes Infrastructure</b></summary>
+<summary><b>🔍 Deep Dive 02: infra-failure-drill · KVM SRE Failure Injection, PITR &amp; HA</b></summary>
 
-> **Problem Statement:** Enterprise e-commerce environments require strict isolation, zero-downtime canary deployments, and resilient cross-node failover without exorbitant cloud staging costs.
+> **Problem Statement:** "Configured successfully" is not operational proof. Real outages happen during disk loss, bad recovery targets, mid-restore storage cuts, key rotation, uncoordinated reboots, and silent configuration drift.
 
-- **ARM64 Native Virtualization:** 4-node Kubernetes cluster virtualized natively on macOS via Apple's `Virtualization.framework` (`Tart`).
-- **Software-Defined Networking:** MetalLB Layer 2 load balancing, Cilium eBPF-based CNI, and automated ingress traffic routing.
-- **Progressive Delivery:** ArgoCD GitOps engine executing automated progressive canary delivery, health gates, and instant rollback.
+- **Declarative KVM Stack:** Terraform (`dmacvicar/libvirt`) + cloud-init + Ansible builds a 6-VM topology (`HAProxy → Nginx → Flask API → Patroni/PostgreSQL 16 + etcd + Ceph RGW + VictoriaMetrics/OpenSearch/Grafana`).
+- **PITR &amp; Safe Recovery Guards:** Implemented `ti-wal-restore` returning exit `126` on unreachable storage/missing keys (preventing half-promoted split timelines), plus automated nightly isolated restore verification (`7.8–12.9s`, `11/11` pass).
+- **Failure Drills at Scale (Stages 1–9):** Tested 5GB (26M-row) `zstd` backup (`42s`, `1.85GB`), accidental delete (`26M → 322` rows) recovered to `0` loss (`32.6s` outage), Patroni switchover (`0` loss, `2.7–2.9s` outage), drain-before-reboot rolling patch (`0/2,409` fail vs `58/945` uncoordinated), and `17` documented troubleshooting logs.
 
-| Telemetry Dimension | Benchmark / SLA Target | Verified Production Metric | Status |
-| :--- | :--- | :--- | :--- |
-| **Cluster Topology** | 3+ Nodes | **4-Node Cluster (1 CP + 3 Workers)** | 🟢 Verified |
-| **Availability SLA** | `99.5%` | **`99.9% Uptime SLA`** | 🟢 Production Ready |
-| **Deployment Disruption** | Canary Gated | **Zero-Downtime Rolling Updates** | 🟢 Continuous |
-
-</details>
-
-<details>
-<summary><b>🔍 Deep Dive 03: IaC_apple_sillicon · Apple Silicon Native Multi-Cluster K8s IaC</b></summary>
-
-> **Problem Statement:** Local multi-cluster staging environments suffer from manual configuration drift, brittle shell scripts, and non-reproducible virtual machine states.
-
-- **Declarative Infrastructure:** 100% declarative Terraform module managing the entire Tart VM lifecycle on Apple Silicon ARM64.
-- **Automated Provisioning:** Cloud-Init disk injection, static network bridge assignment, and Ansible playbook orchestration.
-- **Kernel Acceleration:** Builds custom minimal ARM64 Linux kernels configured with VirtIO-net and VirtIO-blk acceleration.
-
-| Telemetry Dimension | Benchmark / SLA Target | Verified Production Metric | Status |
-| :--- | :--- | :--- | :--- |
-| **Provisioning Velocity** | `< 2m 00s` | **`< 42s Zero-to-Cluster Ready`** | 🟢 High Speed |
-| **Declarative Coverage** | `> 90%` | **`100% Automated Terraform Provisioning`** | 🟢 Zero Drift |
-| **Reproducibility** | Full VM lifecycle | **100% Immutable Declarative State** | 🟢 Deterministic |
+| Telemetry Dimension | Verified Measurement | Status |
+| :--- | :--- | :--- |
+| **Isolated Restore Verification** | **`11 / 11` PASS (`7.8–12.9s` writable)** | 🟢 Automated |
+| **WAL 10s RPO / RTO** | **RPO `2.3–8.9s` · RTO `11.5–13.6s`** | 🟢 Measured |
+| **5GB (26M-row) PITR &amp; Switchover** | **`0` Data Loss (PITR `32.6s`, Switchover `2.9s`)** | 🟢 Verified |
+| **Alert Tuning &amp; Rolling Patch** | **Alerts `12 → 6` (`0` missed) · Patch `0/2,409` fail** | 🟢 Verified |
 
 </details>
 
 <details>
-<summary><b>🔍 Deep Dive 04: devsecops · 4-Cluster Homelab &amp; GitOps Security Platform</b></summary>
+<summary><b>🔍 Deep Dive 03: DEVOPS · 3-Cluster Tart VM K8s, Data HA &amp; 7-MSA Platform</b></summary>
 
-> **Problem Statement:** Cloud native supply chains are vulnerable to unvetted container images, privilege escalation, secret leakage, and cluster runtime drift.
+> **Problem Statement:** High-concurrency ticketing &amp; financial ledger workloads require strict read/write isolation, zero overselling under contention, exact double-entry accounting, and reproducible multi-cluster infrastructure.
 
-- **Segregated Topology:** Strict 4-cluster segmentation: `Dev` → `Staging` → `Prod` → `Ops/Management`.
-- **Shift-Left CI/CD Gating:** Trivy vulnerability scanner halts builds on Critical/High CVEs; Cosign validates cryptographic image provenance.
-- **Runtime Defense:** Kyverno admission policies enforce zero-root container execution; Falco runtime agent streams kernel syscall alerts to Ops in real-time.
+- **3-Cluster Tart VM Topology (`core` profile):** `platform`, `dev`, and `prod` (9 nodes total, Kubernetes `v1.35.11`, `containerd 2.2.1`, Cilium `1.20.5` kube-proxy replacement) running on Apple Silicon (`36 vCPU / 71GB` VM budget).
+- **Data &amp; Messaging HA (`data` NS):** `CloudNativePG` 3-instance sync quorum (`0B` replication lag) + SeaweedFS S3 WAL archiving, `Redis Sentinel` (1M/2R/3S), and `Kafka KRaft` 3-broker (`13` topics, `min.insync.replicas=2`, consumer lag `0`).
+- **7 High-Concurrency MSA (`ticketing` NS):** `edge-gateway`, `queue-service`, `catalog-search-service`, `inventory-lock-service`, `order-payment-service`, `settlement-ledger-service`, `notification-audit-worker`.
+- **Honest Verification Scope (`Gate 0–2` PASS, `Trivy` &amp; `Phase 3–5` Active):** Unit `35/35`, Testcontainers `23/23` (`100` threads / `40` stock = `0` oversell, `20` concurrent idempotent requests = `1` order, `100` ledger postings = `0` diff), E2E smoke `38/38` PASS on both `dev` &amp; `prod`, `20` troubleshooting logs (`TS-001~TS-020`). Trivy HIGH `0` (CRITICAL `2`/image from Spring Framework `6.2.19` tracked for upgrade) and Phase 3–5 (`DevSecOps`, `5-Pillar Observability`, `k6/Chaos`) are actively tracked in `PROGRESS.md`.
 
-| Telemetry Dimension | Benchmark / SLA Target | Verified Production Metric | Status |
-| :--- | :--- | :--- | :--- |
-| **CVE Gating** | Block High/Crit | **100% Automated Trivy CVE Gating** | 🟢 Shift-Left Active |
-| **Runtime Threat Alerting** | `< 2000ms` | **`< 500ms Falco Kernel Alert Dispatch`** | 🟢 Zero-Trust |
-| **Cluster Isolation** | Multi-tenant | **4 Physically Segmented Environments** | 🟢 Hard Boundary |
-
-</details>
-
-<details>
-<summary><b>🔍 Deep Dive 05: Middleware_Hello · High-Concurrency Linux WAS Architecture</b></summary>
-
-> **Problem Statement:** Standard thread-per-connection architectures (Tomcat/Apache default pools) degrade under C10K concurrency spikes due to thread contention and memory bloat.
-
-- **Event-Driven Core:** Asynchronous Web Application Server built from the ground up on the Linux `epoll` reactor pattern.
-- **Edge-Triggered Multiplexing:** Non-blocking socket buffer ring allocators eliminate thread blocking on socket read/write.
-- **Zero-Copy Dispatching:** Dedicated worker thread pool handling request dispatching with zero-copy buffer transfers.
-
-| Telemetry Dimension | Benchmark / SLA Target | Verified Production Metric | Status |
-| :--- | :--- | :--- | :--- |
-| **Concurrent Connections** | `C10K (10,000)` | **`10,000+ Concurrent Connections`** | 🟢 C10K Solved |
-| **Latency Profile** | `p99 < 20ms` | **`Sub-5ms p99 Latency (10k Conns)`** | 🟢 Ultra-Low Latency |
-| **I/O Reactor Engine** | Event-driven | **epoll Edge-Triggered Architecture** | 🟢 Non-blocking |
-
-</details>
-
-<details>
-<summary><b>🔍 Deep Dive 06: ROMA · Scalable Roommate Matching Cloud Backend</b></summary>
-
-> **Problem Statement:** High-volume user matching and real-time geospatial filtering overwhelm relational databases, resulting in table lockups and degraded user experience.
-
-- **Microservice Scaling:** Containerized microservice cluster deployed on Kubernetes with automated HPA (Horizontal Pod Autoscaling).
-- **Distributed Caching:** Multi-tiered Redis distributed caching layer preventing read amplification on PostgreSQL.
-- **Event-Driven Messaging:** Event-driven transactional messaging via message brokers ensuring eventually consistent state synchronization.
-
-| Telemetry Dimension | Benchmark / SLA Target | Verified Production Metric | Status |
-| :--- | :--- | :--- | :--- |
-| **Latency SLA** | `p95 < 100ms` | **`p95 Response Time < 38ms`** | 🟢 SLA Met |
-| **Cache Hit Ratio** | `> 85%` | **`94%+ Redis Distributed Cache Hit`** | 🟢 Zero Read Spikes |
-| **Orchestration** | Microservices | **Kubernetes Multi-Service HPA** | 🟢 Auto-Scaled |
+| Telemetry Dimension | Verified Gate 0–2 Measurement | Status |
+| :--- | :--- | :--- |
+| **Multi-Cluster Nodes &amp; Data HA** | **`9/9` Nodes Ready · CNPG/Kafka Lag `0`** | 🟢 Gate 0–1 PASS |
+| **Testcontainers Concurrency** | **`35/35` Unit · `23/23` IT (`0` Oversell, `0` Ledger Diff)** | 🟢 Gate 2 Verified |
+| **Cluster E2E Smoke (`dev` / `prod`)** | **`38 / 38` PASS (both clusters, `0` restarts)** | 🟢 Gate 2 Verified |
+| **Phase 3–5 (DevSecOps / 5-Pillar / Chaos)** | **Tracked in `PROGRESS.md` (unmeasured targets omitted)** | 🚧 Active Track |
 
 </details>
 
 <br/>
 
 ### 💻 Systems Engineering Console
-<sub>Kernel Tunings &amp; Core Architecture Philosophy</sub>
+<sub>Failure-First Verification &amp; Deterministic Operations</sub>
 
 ```bash
-$ sysctl -a | grep -E "kernel.sched|net.core.somaxconn"
-kernel.sched_latency_ns = 6000000
-net.core.somaxconn = 65535
-net.ipv4.tcp_max_syn_backlog = 65535
+# 1. Verify eBPF kernel syscall probe & ML classifier
+# 2. Run isolated PITR restore verification & config drift check
+$ make smoke && make check && make drift && make restore-verify
 
-# "Simplicity is prerequisite for reliability." — Edsger W. Dijkstra
-# Architecting deterministic, observable, and resilient infrastructure.
+# 3. Validate multi-cluster K8s E2E smoke & ledger reconciliation
+# "Don't trust 'configured successfully' — inject the failure and measure it."
 ```
 
 <br/>

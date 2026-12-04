@@ -1,0 +1,73 @@
+<svg width="850" height="242" viewBox="0 0 850 242" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBgDevopsDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+    <filter id="shadowDevopsDark" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="846" height="238" rx="16" fill="url(#cardBgDevopsDark)" stroke="#30363D" stroke-width="1.2" filter="url(#shadowDevopsDark)" />
+
+  <!-- Top Category Badge -->
+  <g transform="translate(22, 18)">
+    <rect width="286" height="26" rx="13" fill="#1E1B4B" stroke="#3730A3" stroke-width="1" />
+    <circle cx="13" cy="13" r="3.5" fill="#A78BFA" />
+    <text x="24" y="17.5" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11" font-weight="700" letter-spacing="0.04em" fill="#C4B5FD">
+      MULTI-CLUSTER CLOUD NATIVE PLATFORM
+    </text>
+  </g>
+
+  <!-- External Link Icon -->
+  <g transform="translate(804, 19)">
+    <circle cx="12" cy="12" r="12" fill="#21262D" stroke="#30363D" stroke-width="1" />
+    <path d="M9.5 7.5h5v5M14.5 7.5L9 13" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="22" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', 'SF Pro Display', sans-serif" font-size="23" font-weight="800" letter-spacing="-0.025em" fill="#F0F6FC">
+    DEVOPS
+  </text>
+  <text x="122" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="14" font-weight="700" fill="#A78BFA">
+    3-Cluster Tart VM K8s · 7 High-Concurrency MSA · Data HA &amp; DevSecOps
+  </text>
+
+  <!-- Bullets -->
+  <text x="22" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="13" font-weight="400" fill="#C9D1D9">
+    • 9-node K8s v1.35 + Cilium eBPF · CloudNativePG Sync Quorum (0B lag) · Redis Sentinel · Kafka KRaft (lag 0)
+  </text>
+  <text x="22" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="13" font-weight="400" fill="#C9D1D9">
+    • Gate 0-2 verified: 38/38 E2E smoke (dev/prod), 100T/40 stock 0 oversell, double-entry ledger diff 0
+  </text>
+
+  <!-- Telemetry Strip -->
+  <g transform="translate(22, 144)">
+    <rect width="806" height="34" rx="8" fill="#21262D" stroke="#30363D" stroke-width="1" />
+    <text x="16" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="12" font-weight="600" fill="#C9D1D9">
+      NODES: <tspan font-weight="700" fill="#3FB950">9/9 Ready</tspan> &#160;&#160;|&#160;&#160; E2E SMOKE: <tspan font-weight="700" fill="#58A6FF">38/38 PASS</tspan> &#160;&#160;|&#160;&#160; OVERSELL: <tspan font-weight="700" fill="#3FB950">0</tspan> &#160;&#160;|&#160;&#160; LEDGER DIFF: <tspan font-weight="700" fill="#A78BFA">0</tspan> &#160;&#160;|&#160;&#160; TS LOGS: <tspan font-weight="700" fill="#F0F6FC">20</tspan>
+    </text>
+  </g>
+
+  <!-- Tech Pills -->
+  <g transform="translate(22, 192)">
+    <rect width="114" height="28" rx="8" fill="#1E1B4B" stroke="#4C1D95" stroke-width="1" />
+    <text x="57" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#C4B5FD" text-anchor="middle">Kubernetes v1.35</text>
+
+    <rect x="124" width="102" height="28" rx="8" fill="#21262D" stroke="#30363D" stroke-width="1" />
+    <text x="175" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="600" fill="#C9D1D9" text-anchor="middle">Cilium eBPF</text>
+
+    <rect x="236" width="152" height="28" rx="8" fill="#21262D" stroke="#30363D" stroke-width="1" />
+    <text x="312" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="600" fill="#C9D1D9" text-anchor="middle">CNPG / Redis / Kafka</text>
+
+    <rect x="398" width="136" height="28" rx="8" fill="#21262D" stroke="#30363D" stroke-width="1" />
+    <text x="466" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="600" fill="#C9D1D9" text-anchor="middle">Spring Boot 7-MSA</text>
+
+    <rect x="544" width="124" height="28" rx="8" fill="#21262D" stroke="#30363D" stroke-width="1" />
+    <text x="606" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="600" fill="#C9D1D9" text-anchor="middle">Trivy / DevSecOps</text>
+
+    <rect x="678" width="128" height="28" rx="8" fill="#21262D" stroke="#30363D" stroke-width="1" />
+    <text x="742" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="600" fill="#C9D1D9" text-anchor="middle">Tart VM · SeaweedFS</text>
+  </g>
+</svg>

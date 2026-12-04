@@ -38,60 +38,70 @@
   <g transform="translate(24, 20)">
     <circle cx="4" cy="5" r="3.5" fill="#2563EB" />
     <text x="16" y="9" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11" font-weight="700" letter-spacing="0.06em" fill="#2563EB">
-      TACTICAL COMMAND DECK · SHORTCUT ARCHITECTURE
+      TACTICAL COMMAND DECK · PINNED ARCHITECTURE MATRIX
     </text>
     <text x="798" y="9" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" fill="#94A3B8" text-anchor="end">
-      APPLE HIG TACTILE SWITCH · 60g ACTUATION
+      KERNEL · RESILIENCE · MULTI-CLUSTER K8S
     </text>
   </g>
 
-  <!-- Key 1: ⎋ ESC (Kernel 6.x) -->
-  <g class="k-esc" transform="translate(15, 46)" filter="url(#keyBevelShadowLight)">
-    <!-- Base Chamfer -->
-    <rect width="125" height="66" rx="12" fill="#E2E8F0" />
-    <!-- Top Cap -->
-    <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
-    <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">⎋ ESC</text>
-    <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#2563EB">Kernel 6.x</text>
+  <!-- Key 1: eBPF / BCC -->
+  <g transform="translate(15, 46)">
+    <g class="k-esc" filter="url(#keyBevelShadowLight)">
+      <rect width="125" height="66" rx="12" fill="#E2E8F0" />
+      <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
+      <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">⎋ KERNEL</text>
+      <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#2563EB">eBPF / BCC</text>
+    </g>
   </g>
 
-  <!-- Key 2: ⇥ TAB (eBPF / libbpf) -->
-  <g class="k-tab" transform="translate(154, 46)" filter="url(#keyBevelShadowLight)">
-    <rect width="125" height="66" rx="12" fill="#E2E8F0" />
-    <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
-    <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">⇥ TAB</text>
-    <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#059669">eBPF · libbpf</text>
+  <!-- Key 2: KVM · Tart VM -->
+  <g transform="translate(154, 46)">
+    <g class="k-tab" filter="url(#keyBevelShadowLight)">
+      <rect width="125" height="66" rx="12" fill="#E2E8F0" />
+      <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
+      <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">⇥ VIRT</text>
+      <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#059669">KVM · Tart VM</text>
+    </g>
   </g>
 
-  <!-- Key 3: ⌘ K (K8s Clusters) - Highlighted Signature Key -->
-  <g class="k-cmd" transform="translate(293, 46)" filter="url(#keyBevelShadowLight)">
-    <rect width="125" height="66" rx="12" fill="#BFDBFE" />
-    <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopBlueLight)" stroke="#93C5FD" stroke-width="1.2" />
-    <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#1D4ED8">⌘ + K</text>
-    <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="800" fill="#1D4ED8">K8s Clusters</text>
+  <!-- Key 3: K8s · Cilium (Highlighted Signature Key) -->
+  <g transform="translate(293, 46)">
+    <g class="k-cmd" filter="url(#keyBevelShadowLight)">
+      <rect width="125" height="66" rx="12" fill="#BFDBFE" />
+      <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopBlueLight)" stroke="#93C5FD" stroke-width="1.2" />
+      <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#1D4ED8">⌘ + K</text>
+      <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="800" fill="#1D4ED8">K8s · Cilium</text>
+    </g>
   </g>
 
-  <!-- Key 4: ⌥ T (Terraform IaC) -->
-  <g class="k-opt" transform="translate(432, 46)" filter="url(#keyBevelShadowLight)">
-    <rect width="125" height="66" rx="12" fill="#E2E8F0" />
-    <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
-    <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">⌥ + T</text>
-    <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#7C3AED">Terraform IaC</text>
+  <!-- Key 4: Terraform · Ansible -->
+  <g transform="translate(432, 46)">
+    <g class="k-opt" filter="url(#keyBevelShadowLight)">
+      <rect width="125" height="66" rx="12" fill="#E2E8F0" />
+      <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
+      <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">⌥ + IAC</text>
+      <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="10.5" font-weight="700" fill="#7C3AED">Terraform·Ansible</text>
+    </g>
   </g>
 
-  <!-- Key 5: ⇧ A (ArgoCD GitOps) -->
-  <g class="k-shf" transform="translate(571, 46)" filter="url(#keyBevelShadowLight)">
-    <rect width="125" height="66" rx="12" fill="#E2E8F0" />
-    <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
-    <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">⇧ + A</text>
-    <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#D97706">ArgoCD GitOps</text>
+  <!-- Key 5: Patroni · CNPG -->
+  <g transform="translate(571, 46)">
+    <g class="k-shf" filter="url(#keyBevelShadowLight)">
+      <rect width="125" height="66" rx="12" fill="#E2E8F0" />
+      <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
+      <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">⇧ + HA</text>
+      <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#D97706">Patroni · CNPG</text>
+    </g>
   </g>
 
-  <!-- Key 6: ↩ RET (epoll WAS) -->
-  <g class="k-ret" transform="translate(710, 46)" filter="url(#keyBevelShadowLight)">
-    <rect width="125" height="66" rx="12" fill="#E2E8F0" />
-    <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
-    <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">↩ RETURN</text>
-    <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#DC2626">epoll WAS</text>
+  <!-- Key 6: 0-Loss SRE -->
+  <g transform="translate(710, 46)">
+    <g class="k-ret" filter="url(#keyBevelShadowLight)">
+      <rect width="125" height="66" rx="12" fill="#E2E8F0" />
+      <rect x="1.5" y="1.5" width="122" height="60" rx="10" fill="url(#keyTopLight)" stroke="#CBD5E1" stroke-width="1" />
+      <text x="12" y="22" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A">↩ DRILL</text>
+      <text x="12" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif" font-size="11.5" font-weight="700" fill="#DC2626">0-Loss SRE</text>
+    </g>
   </g>
 </svg>
